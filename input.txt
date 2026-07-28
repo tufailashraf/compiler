@@ -1,0 +1,12 @@
+int main()
+{
+    int age = 20;
+    float salary = 35000.50;
+
+    if(age >= 18)
+    {
+        print("Adult");
+    }
+
+    return 0;
+}
